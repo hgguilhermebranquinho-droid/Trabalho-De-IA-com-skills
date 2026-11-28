@@ -1,4 +1,4 @@
-id_venda,data,cidade,categoria,produto,quantidade,preco_unitario,forma_pagamento,valor_venda
+﻿id_venda,data,cidade,categoria,produto,quantidade,preco_unitario,forma_pagamento,valor_venda
 V0001,2026-01-01,Santos,Livros,Livro de aventuras,4,42,Dinheiro,168.00
 V0002,2026-01-01,Sorocaba,Livros,Livro de receitas,4,55,Cartão,220.00
 V0003,2026-01-02,Campinas,Acessórios,Estojo,3,22,Dinheiro,66.00

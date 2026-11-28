@@ -1,0 +1,16 @@
+# Ambientes Python e arquivos gerados localmente
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Cache de ferramentas de desenvolvimento
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
